@@ -1,4 +1,5 @@
-# Shows the sakura picture that fits the time of day in every kitty window.
+# Shows a sakura tree in kitty windows that run herdr, coloured for the time of day.
+import os
 from datetime import datetime
 
 from kitty.boss import get_boss
@@ -7,36 +8,52 @@ from kitty.fast_data_types import add_timer
 shown = {}
 
 
-def picture(hour):
+def time_of_day(hour):
     if 6 <= hour < 10:
-        return "sakura-morning.png"
+        return "morning"
     if 10 <= hour < 17:
-        return "sakura-day.png"
+        return "day"
     if 17 <= hour < 20:
-        return "sakura-evening.png"
-    return "sakura-night.png"
+        return "evening"
+    return "night"
 
 
-def show(window):
-    path = picture(datetime.now().hour)
-    if shown.get(window.id) != path:
-        window.set_logo(path)
-        shown[window.id] = path
+def runs_herdr(window):
+    for process in window.child.foreground_processes:
+        command = process["cmdline"]
+        if command and os.path.basename(command[0]) == "herdr":
+            return True
+    return False
+
+
+def update(window):
+    picture = ""
+    if runs_herdr(window):
+        mode = "dark" if window.is_dark else "light"
+        picture = f"sakura-{time_of_day(datetime.now().hour)}-{mode}.png"
+    if shown.get(window.id, "") != picture:
+        window.set_logo(picture)
+        shown[window.id] = picture
+        # Windows out of focus don't redraw by themselves.
         window.refresh()
 
 
-def show_all(timer_id):
+def update_all(timer_id):
     for window in get_boss().all_windows:
-        show(window)
+        update(window)
 
 
 def on_load(boss, data):
-    add_timer(show_all, 60, True)
+    add_timer(update_all, 60, True)
 
 
-# Kitty calls this when a window opens, so new windows don't wait for the timer.
-def on_resize(boss, window, data):
-    show(window)
+# Starting or leaving herdr changes the title, so the tree doesn't wait for the timer.
+def on_title_change(boss, window, data):
+    update(window)
+
+
+def on_color_scheme_preference_change(boss, window, data):
+    update(window)
 
 
 def on_close(boss, window, data):

@@ -23,9 +23,9 @@ Restart kitty. In herdr, press `Ctrl+B`, then `Shift+R` to load the settings. Bo
 
 ## Sakura tree
 
-Kitty draws a sakura tree in the bottom left corner of every window, behind the text. In herdr it sits at the bottom of the sidebar. The tree is a simpler, still version of the one on my website.
+When herdr is running, kitty draws a sakura tree behind the text in the bottom left corner. It sits at the bottom of herdr's sidebar. The tree is a simpler, still version of the one on my website.
 
-`kitty/sakura.py` changes the colours with the time of day:
+`kitty/sakura.py` picks light or dark colours to match kitty, and changes them with the time of day:
 
 - 6:00 to 10:00 is morning.
 - 10:00 to 17:00 is day.
