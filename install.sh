@@ -175,6 +175,7 @@ if has plasma-apply-colorscheme; then
   for file in "$repo"/kde/*.colors; do
     link "$file" "$HOME/.local/share/color-schemes/$(basename "$file")"
   done
+  link "$repo/kde/bepis-plasma" "$HOME/.local/share/plasma/desktoptheme/bepis-plasma"
 fi
 
 if [ -f "$HOME/.oh-my-zsh/oh-my-zsh.sh" ]; then

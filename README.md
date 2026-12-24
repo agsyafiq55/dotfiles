@@ -119,7 +119,7 @@ To remove it, open `chrome://settings/appearance` and reset the theme.
 
 ## KDE colours
 
-The installer adds the colour schemes but doesn't turn them on.
+The installer adds the colour schemes and dock markers but doesn't turn them on.
 
 1. If you've set your own accent colour, remove it so the theme's red shows:
 
@@ -139,6 +139,19 @@ The installer adds the colour schemes but doesn't turn them on.
    ```sh
    plasma-apply-wallpaperimage ~/Projects/dotfiles/kde/wallpapers/pagoda-dark.png
    ```
+
+4. Make open apps easier to spot in the dock:
+
+   ```sh
+   plasma-apply-desktoptheme bepis-plasma
+   ```
+
+   | Line | App |
+   | --- | --- |
+   | Red | Active |
+   | White, or black in light mode | Open |
+   | Grey | Minimised |
+   | Yellow | Wants your attention |
 
 ## Colours
 

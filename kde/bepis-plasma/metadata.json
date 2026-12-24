@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Description": "Breeze with clearer dock markers",
+        "Id": "bepis-plasma",
+        "Name": "Bepis"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
