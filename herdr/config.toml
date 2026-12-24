@@ -63,7 +63,6 @@ tab_bar_right_separator = " · "
 rows = [
   ["state_icon", { token = "workspace", bold = true }, "state_text"],
   ["terminal_title_stripped"],
-  ["machine", "agent", "tab"],
 ]
 
 [ui.toast]
