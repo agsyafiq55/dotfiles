@@ -18,6 +18,7 @@ My terminal setup for macOS and Linux: paper grey or true black, one red accent 
 | `kitty/` | [kitty](https://sw.kovidgoyal.net/kitty/) | The terminal, with its colours and the sakura tree |
 | `herdr/` | [herdr](https://herdr.dev) | Runs several coding agents side by side |
 | `zsh/` | [Oh My Zsh](https://ohmyz.sh) | The `bepis` prompt theme |
+| `chrome/` | [Chrome](https://www.google.com/chrome/) | Light and dark themes, [added by hand](#chrome-theme) |
 
 My Claude Code setup is in [bepis-stack](https://github.com/agsyafiq55/bepis-stack).
 
@@ -104,9 +105,20 @@ The tree appears in the corner while herdr is running, and changes colour throug
 
 To remove it, delete the `watcher` and `window_logo` lines from `kitty/kitty.conf`.
 
+## Chrome theme
+
+Chrome doesn't let the installer add themes, so do this once on each computer:
+
+1. Open `chrome://extensions` and turn on **Developer mode**.
+2. Click **Load unpacked** and choose `chrome/bepis-dark` or `chrome/bepis-light`.
+
+The theme doesn't follow your desktop's light or dark setting. To switch, load the other folder.
+
+To remove it, open `chrome://settings/appearance` and reset the theme.
+
 ## Colours
 
-Light and dark follow your desktop setting. In herdr's sidebar, the colours show what each agent is doing:
+In kitty and herdr, light and dark follow your desktop setting. In herdr's sidebar, the colours show what each agent is doing:
 
 | Colour | Agent |
 | --- | --- |

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "version": "1.0",
+  "name": "bepis light",
+  "description": "Paper grey, with one red accent.",
+  "theme": {
+    "colors": {
+      "frame": [205, 206, 201],
+      "frame_inactive": [205, 206, 201],
+      "background_tab": [205, 206, 201],
+      "background_tab_inactive": [205, 206, 201],
+      "tab_background_text": [75, 76, 72],
+      "tab_background_text_inactive": [75, 76, 72],
+      "tab_text": [0, 0, 0],
+      "toolbar": [235, 236, 232],
+      "toolbar_text": [0, 0, 0],
+      "toolbar_button_icon": [184, 58, 53],
+      "bookmark_text": [0, 0, 0],
+      "omnibox_text": [0, 0, 0],
+      "ntp_background": [235, 236, 232],
+      "ntp_text": [0, 0, 0],
+      "ntp_link": [184, 58, 53]
+    }
+  }
+}

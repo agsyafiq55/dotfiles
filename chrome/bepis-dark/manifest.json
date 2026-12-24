@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "version": "1.0",
+  "name": "bepis dark",
+  "description": "True black, with one red accent.",
+  "theme": {
+    "colors": {
+      "frame": [0, 0, 0],
+      "frame_inactive": [0, 0, 0],
+      "background_tab": [0, 0, 0],
+      "background_tab_inactive": [0, 0, 0],
+      "tab_background_text": [155, 156, 150],
+      "tab_background_text_inactive": [155, 156, 150],
+      "tab_text": [232, 232, 227],
+      "toolbar": [43, 43, 41],
+      "toolbar_text": [232, 232, 227],
+      "toolbar_button_icon": [219, 80, 74],
+      "bookmark_text": [232, 232, 227],
+      "omnibox_text": [232, 232, 227],
+      "ntp_background": [0, 0, 0],
+      "ntp_text": [232, 232, 227],
+      "ntp_link": [219, 80, 74]
+    }
+  }
+}
