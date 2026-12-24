@@ -1,0 +1,90 @@
+onboarding = false
+
+[theme]
+name = "terminal"
+auto_switch = true
+dark_name = "terminal"
+light_name = "terminal"
+
+# Agent states: red is blocked, yellow is working, teal is done, green is idle.
+# Teal is set to the bepis green and green to grey, so idle agents stay quiet.
+[theme.custom.dark]
+accent = "#db504a"
+red = "#db504a"
+yellow = "#c9a956"
+teal = "#8fae7b"
+green = "#9b9c96"
+blue = "#9b9c96"
+mauve = "#db504a"
+peach = "#c9a956"
+text = "#e8e8e3"
+subtext0 = "#9b9c96"
+overlay0 = "#9b9c96"
+overlay1 = "#e8e8e3"
+surface0 = "#1a1a19"
+surface1 = "#9b9c96"
+surface_dim = "#9b9c96"
+panel_bg = "#000000"
+active_row_bg = "#2b2b29"
+selection_bg = "#782c29"
+
+[theme.custom.light]
+accent = "#b83a35"
+red = "#b83a35"
+yellow = "#7a5600"
+teal = "#3f6b2e"
+green = "#4b4c48"
+blue = "#4b4c48"
+mauve = "#b83a35"
+peach = "#7a5600"
+text = "#000000"
+subtext0 = "#4b4c48"
+overlay0 = "#4b4c48"
+overlay1 = "#000000"
+surface0 = "#dcddd8"
+surface1 = "#4b4c48"
+surface_dim = "#4b4c48"
+panel_bg = "#ebece8"
+active_row_bg = "#cdcec9"
+selection_bg = "#e18883"
+
+[ui]
+sidebar_width = 32
+status_indicators = "symbols"
+show_agent_labels_on_pane_borders = true
+tab_bar_right = [
+  { type = "zoom" },
+  { type = "datetime", format = "%a %d %b" },
+  { type = "datetime", format = "%H:%M" },
+]
+tab_bar_right_separator = " · "
+
+[ui.sidebar.agents]
+row_gap = 1
+rows = [
+  ["state_icon", { token = "workspace", bold = true }, "state_text"],
+  ["terminal_title_stripped"],
+  ["machine", "agent", "tab"],
+]
+
+[ui.toast]
+delivery = "herdr"
+
+[keys]
+focus_agent = "prefix+alt+1..9"
+
+[[keys.command]]
+key = "prefix+alt+g"
+type = "popup"
+command = "lazygit"
+description = "open lazygit"
+width = "85%"
+height = "85%"
+
+[[keys.command]]
+key = "prefix+alt+t"
+type = "popup"
+command = "exec \"${SHELL:-sh}\""
+description = "open a scratch terminal"
+width = "70%"
+height = "60%"
