@@ -134,6 +134,12 @@ The installer adds the colour schemes but doesn't turn them on.
    plasma-apply-colorscheme BepisLight
    ```
 
+3. Set the dark wallpaper, a torii gate drawn in tiny characters:
+
+   ```sh
+   plasma-apply-wallpaperimage ~/Projects/dotfiles/kde/wallpapers/torii-dark.png
+   ```
+
 ## Colours
 
 In kitty and herdr, light and dark follow your desktop setting. In herdr's sidebar, the colours show what each agent is doing:
