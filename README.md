@@ -19,4 +19,10 @@ ln -sf ~/Projects/dotfiles/claude/themes/*.json ~/.claude/themes/
 
 Restart kitty and Claude Code. In Claude Code, type `/theme` and pick "Bepis dark" or "Bepis light".
 
+To make code in Claude Code's diffs plain text, add this to `~/.claude/settings.json`:
+
+```json
+"env": { "CLAUDE_CODE_SYNTAX_HIGHLIGHT": "false" }
+```
+
 Kitty switches between light and dark with your desktop. Claude Code does not switch these themes, so pick the other one by hand.

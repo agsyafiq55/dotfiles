@@ -42,6 +42,8 @@
     "rate_limit_fill": "#b83a35",
     "rate_limit_empty": "#cdcec9",
     "briefLabelYou": "#4b4c48",
-    "briefLabelClaude": "#b83a35"
+    "briefLabelClaude": "#b83a35",
+    "clawd_body": "#b83a35",
+    "clawd_background": "#ebece8"
   }
 }
