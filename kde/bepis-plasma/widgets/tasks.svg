@@ -7,24 +7,24 @@
 .ColorScheme-NeutralText{color:#c9a956}
 .ColorScheme-PositiveText{color:#8fae7b}
 </style>
-<g id="normal-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="2" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="5" width="4" height="1"/></g>
-<g id="normal-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="8" y="2" width="16" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="5" width="16" height="1"/></g>
-<g id="normal-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="24" y="2" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="5" width="4" height="1"/></g>
-<g id="normal-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="6" width="4" height="16"/></g>
-<g id="normal-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="6" width="16" height="16"/></g>
-<g id="normal-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="6" width="4" height="16"/></g>
-<g id="normal-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="22" width="4" height="4"/></g>
-<g id="normal-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="22" width="16" height="4"/></g>
-<g id="normal-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="22" width="4" height="4"/></g>
-<g id="minimized-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="2" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="5" width="4" height="1"/></g>
-<g id="minimized-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="40" y="2" width="16" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="5" width="16" height="1"/></g>
-<g id="minimized-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="56" y="2" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="5" width="4" height="1"/></g>
-<g id="minimized-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="6" width="4" height="16"/></g>
-<g id="minimized-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="6" width="16" height="16"/></g>
-<g id="minimized-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="6" width="4" height="16"/></g>
-<g id="minimized-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="22" width="4" height="4"/></g>
-<g id="minimized-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="22" width="16" height="4"/></g>
-<g id="minimized-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="22" width="4" height="4"/></g>
+<g id="normal-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="2" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="5" width="4" height="1"/></g>
+<g id="normal-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="8" y="2" width="16" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="5" width="16" height="1"/></g>
+<g id="normal-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="24" y="2" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="5" width="4" height="1"/></g>
+<g id="normal-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="6" width="4" height="16"/></g>
+<g id="normal-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="6" width="16" height="16"/></g>
+<g id="normal-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="6" width="4" height="16"/></g>
+<g id="normal-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="22" width="4" height="4"/></g>
+<g id="normal-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="22" width="16" height="4"/></g>
+<g id="normal-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="22" width="4" height="4"/></g>
+<g id="minimized-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="2" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="5" width="4" height="1"/></g>
+<g id="minimized-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="40" y="2" width="16" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="5" width="16" height="1"/></g>
+<g id="minimized-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="56" y="2" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="5" width="4" height="1"/></g>
+<g id="minimized-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="6" width="4" height="16"/></g>
+<g id="minimized-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="6" width="16" height="16"/></g>
+<g id="minimized-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="6" width="4" height="16"/></g>
+<g id="minimized-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="22" width="4" height="4"/></g>
+<g id="minimized-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="22" width="16" height="4"/></g>
+<g id="minimized-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="22" width="4" height="4"/></g>
 <g id="focus-topleft"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1" x="68" y="2" width="4" height="3"/><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="68" y="5" width="4" height="1"/></g>
 <g id="focus-top"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1" x="72" y="2" width="16" height="3"/><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="72" y="5" width="16" height="1"/></g>
 <g id="focus-topright"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1" x="88" y="2" width="4" height="3"/><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="88" y="5" width="4" height="1"/></g>
@@ -61,24 +61,24 @@
 <g id="progress-bottomleft"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="164" y="22" width="4" height="4"/></g>
 <g id="progress-bottom"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="168" y="22" width="16" height="4"/></g>
 <g id="progress-bottomright"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="184" y="22" width="4" height="4"/></g>
-<g id="north-normal-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="30" width="4" height="4"/></g>
-<g id="north-normal-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="30" width="16" height="4"/></g>
-<g id="north-normal-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="30" width="4" height="4"/></g>
-<g id="north-normal-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="34" width="4" height="16"/></g>
-<g id="north-normal-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="34" width="16" height="16"/></g>
-<g id="north-normal-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="34" width="4" height="16"/></g>
-<g id="north-normal-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="51" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="50" width="4" height="1"/></g>
-<g id="north-normal-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="8" y="51" width="16" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="50" width="16" height="1"/></g>
-<g id="north-normal-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="24" y="51" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="50" width="4" height="1"/></g>
-<g id="north-minimized-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="30" width="4" height="4"/></g>
-<g id="north-minimized-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="30" width="16" height="4"/></g>
-<g id="north-minimized-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="30" width="4" height="4"/></g>
-<g id="north-minimized-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="34" width="4" height="16"/></g>
-<g id="north-minimized-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="34" width="16" height="16"/></g>
-<g id="north-minimized-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="34" width="4" height="16"/></g>
-<g id="north-minimized-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="51" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="50" width="4" height="1"/></g>
-<g id="north-minimized-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="40" y="51" width="16" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="50" width="16" height="1"/></g>
-<g id="north-minimized-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="56" y="51" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="50" width="4" height="1"/></g>
+<g id="north-normal-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="30" width="4" height="4"/></g>
+<g id="north-normal-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="30" width="16" height="4"/></g>
+<g id="north-normal-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="30" width="4" height="4"/></g>
+<g id="north-normal-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="34" width="4" height="16"/></g>
+<g id="north-normal-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="34" width="16" height="16"/></g>
+<g id="north-normal-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="34" width="4" height="16"/></g>
+<g id="north-normal-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="51" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="50" width="4" height="1"/></g>
+<g id="north-normal-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="8" y="51" width="16" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="50" width="16" height="1"/></g>
+<g id="north-normal-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="24" y="51" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="50" width="4" height="1"/></g>
+<g id="north-minimized-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="30" width="4" height="4"/></g>
+<g id="north-minimized-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="30" width="16" height="4"/></g>
+<g id="north-minimized-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="30" width="4" height="4"/></g>
+<g id="north-minimized-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="34" width="4" height="16"/></g>
+<g id="north-minimized-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="34" width="16" height="16"/></g>
+<g id="north-minimized-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="34" width="4" height="16"/></g>
+<g id="north-minimized-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="51" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="50" width="4" height="1"/></g>
+<g id="north-minimized-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="40" y="51" width="16" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="50" width="16" height="1"/></g>
+<g id="north-minimized-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="56" y="51" width="4" height="3"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="50" width="4" height="1"/></g>
 <g id="north-focus-topleft"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="68" y="30" width="4" height="4"/></g>
 <g id="north-focus-top"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="72" y="30" width="16" height="4"/></g>
 <g id="north-focus-topright"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="88" y="30" width="4" height="4"/></g>
@@ -115,24 +115,24 @@
 <g id="north-progress-bottomleft"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.7" x="164" y="51" width="4" height="3"/><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="164" y="50" width="4" height="1"/></g>
 <g id="north-progress-bottom"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.7" x="168" y="51" width="16" height="3"/><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="168" y="50" width="16" height="1"/></g>
 <g id="north-progress-bottomright"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.7" x="184" y="51" width="4" height="3"/><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="184" y="50" width="4" height="1"/></g>
-<g id="west-normal-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="58" width="4" height="4"/></g>
-<g id="west-normal-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="58" width="16" height="4"/></g>
-<g id="west-normal-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="25" y="58" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="58" width="1" height="4"/></g>
-<g id="west-normal-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="62" width="4" height="16"/></g>
-<g id="west-normal-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="62" width="16" height="16"/></g>
-<g id="west-normal-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="25" y="62" width="3" height="16"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="62" width="1" height="16"/></g>
-<g id="west-normal-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="4" y="78" width="4" height="4"/></g>
-<g id="west-normal-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="78" width="16" height="4"/></g>
-<g id="west-normal-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="25" y="78" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="78" width="1" height="4"/></g>
-<g id="west-minimized-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="58" width="4" height="4"/></g>
-<g id="west-minimized-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="58" width="16" height="4"/></g>
-<g id="west-minimized-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="57" y="58" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="58" width="1" height="4"/></g>
-<g id="west-minimized-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="62" width="4" height="16"/></g>
-<g id="west-minimized-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="62" width="16" height="16"/></g>
-<g id="west-minimized-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="57" y="62" width="3" height="16"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="62" width="1" height="16"/></g>
-<g id="west-minimized-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="36" y="78" width="4" height="4"/></g>
-<g id="west-minimized-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="78" width="16" height="4"/></g>
-<g id="west-minimized-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="57" y="78" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="78" width="1" height="4"/></g>
+<g id="west-normal-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="58" width="4" height="4"/></g>
+<g id="west-normal-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="58" width="16" height="4"/></g>
+<g id="west-normal-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="25" y="58" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="58" width="1" height="4"/></g>
+<g id="west-normal-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="62" width="4" height="16"/></g>
+<g id="west-normal-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="62" width="16" height="16"/></g>
+<g id="west-normal-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="25" y="62" width="3" height="16"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="62" width="1" height="16"/></g>
+<g id="west-normal-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="4" y="78" width="4" height="4"/></g>
+<g id="west-normal-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="78" width="16" height="4"/></g>
+<g id="west-normal-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="25" y="78" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="78" width="1" height="4"/></g>
+<g id="west-minimized-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="58" width="4" height="4"/></g>
+<g id="west-minimized-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="58" width="16" height="4"/></g>
+<g id="west-minimized-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="57" y="58" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="58" width="1" height="4"/></g>
+<g id="west-minimized-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="62" width="4" height="16"/></g>
+<g id="west-minimized-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="62" width="16" height="16"/></g>
+<g id="west-minimized-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="57" y="62" width="3" height="16"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="62" width="1" height="16"/></g>
+<g id="west-minimized-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="36" y="78" width="4" height="4"/></g>
+<g id="west-minimized-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="78" width="16" height="4"/></g>
+<g id="west-minimized-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="57" y="78" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="78" width="1" height="4"/></g>
 <g id="west-focus-topleft"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="68" y="58" width="4" height="4"/></g>
 <g id="west-focus-top"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="72" y="58" width="16" height="4"/></g>
 <g id="west-focus-topright"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1" x="89" y="58" width="3" height="4"/><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="88" y="58" width="1" height="4"/></g>
@@ -169,24 +169,24 @@
 <g id="west-progress-bottomleft"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="164" y="78" width="4" height="4"/></g>
 <g id="west-progress-bottom"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="168" y="78" width="16" height="4"/></g>
 <g id="west-progress-bottomright"><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.7" x="185" y="78" width="3" height="4"/><rect class="ColorScheme-PositiveText" fill="currentColor" fill-opacity="0.3" x="184" y="78" width="1" height="4"/></g>
-<g id="east-normal-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="86" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="7" y="86" width="1" height="4"/></g>
-<g id="east-normal-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="86" width="16" height="4"/></g>
-<g id="east-normal-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="86" width="4" height="4"/></g>
-<g id="east-normal-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="90" width="3" height="16"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="7" y="90" width="1" height="16"/></g>
-<g id="east-normal-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="90" width="16" height="16"/></g>
-<g id="east-normal-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="90" width="4" height="16"/></g>
-<g id="east-normal-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="106" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="7" y="106" width="1" height="4"/></g>
-<g id="east-normal-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="8" y="106" width="16" height="4"/></g>
-<g id="east-normal-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.16" x="24" y="106" width="4" height="4"/></g>
-<g id="east-minimized-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="86" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="39" y="86" width="1" height="4"/></g>
-<g id="east-minimized-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="86" width="16" height="4"/></g>
-<g id="east-minimized-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="86" width="4" height="4"/></g>
-<g id="east-minimized-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="90" width="3" height="16"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="39" y="90" width="1" height="16"/></g>
-<g id="east-minimized-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="90" width="16" height="16"/></g>
-<g id="east-minimized-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="90" width="4" height="16"/></g>
-<g id="east-minimized-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="106" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="39" y="106" width="1" height="4"/></g>
-<g id="east-minimized-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="40" y="106" width="16" height="4"/></g>
-<g id="east-minimized-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.05" x="56" y="106" width="4" height="4"/></g>
+<g id="east-normal-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="86" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="7" y="86" width="1" height="4"/></g>
+<g id="east-normal-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="86" width="16" height="4"/></g>
+<g id="east-normal-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="86" width="4" height="4"/></g>
+<g id="east-normal-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="90" width="3" height="16"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="7" y="90" width="1" height="16"/></g>
+<g id="east-normal-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="90" width="16" height="16"/></g>
+<g id="east-normal-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="90" width="4" height="16"/></g>
+<g id="east-normal-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="1" x="4" y="106" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="7" y="106" width="1" height="4"/></g>
+<g id="east-normal-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="8" y="106" width="16" height="4"/></g>
+<g id="east-normal-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.38" x="24" y="106" width="4" height="4"/></g>
+<g id="east-minimized-topleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="86" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="39" y="86" width="1" height="4"/></g>
+<g id="east-minimized-top"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="86" width="16" height="4"/></g>
+<g id="east-minimized-topright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="86" width="4" height="4"/></g>
+<g id="east-minimized-left"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="90" width="3" height="16"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="39" y="90" width="1" height="16"/></g>
+<g id="east-minimized-center"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="90" width="16" height="16"/></g>
+<g id="east-minimized-right"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="90" width="4" height="16"/></g>
+<g id="east-minimized-bottomleft"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.45" x="36" y="106" width="3" height="4"/><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="39" y="106" width="1" height="4"/></g>
+<g id="east-minimized-bottom"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="40" y="106" width="16" height="4"/></g>
+<g id="east-minimized-bottomright"><rect class="ColorScheme-Text" fill="currentColor" fill-opacity="0.15" x="56" y="106" width="4" height="4"/></g>
 <g id="east-focus-topleft"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="1" x="68" y="86" width="3" height="4"/><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="71" y="86" width="1" height="4"/></g>
 <g id="east-focus-top"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="72" y="86" width="16" height="4"/></g>
 <g id="east-focus-topright"><rect class="ColorScheme-ButtonFocus" fill="currentColor" fill-opacity="0.4" x="88" y="86" width="4" height="4"/></g>
