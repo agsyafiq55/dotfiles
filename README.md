@@ -18,6 +18,7 @@ My terminal setup for macOS and Linux: paper grey or true black, one red accent 
 | `kitty/` | [kitty](https://sw.kovidgoyal.net/kitty/) | The terminal, with its colours and the sakura tree |
 | `herdr/` | [herdr](https://herdr.dev) | Runs several coding agents side by side |
 | `zsh/` | [Oh My Zsh](https://ohmyz.sh) | The `bepis` prompt theme |
+| `kde/` | [KDE Plasma](https://kde.org/plasma-desktop/) | Light and dark colour schemes, [turned on by hand](#kde-colours) |
 | `chrome/` | [Chrome](https://www.google.com/chrome/) | Light and dark themes, [added by hand](#chrome-theme) |
 
 My Claude Code setup is in [bepis-stack](https://github.com/agsyafiq55/bepis-stack).
@@ -115,6 +116,23 @@ Chrome doesn't let the installer add themes, so do this once on each computer:
 The theme doesn't follow your desktop's light or dark setting. To switch, load the other folder.
 
 To remove it, open `chrome://settings/appearance` and reset the theme.
+
+## KDE colours
+
+The installer adds the colour schemes but doesn't turn them on.
+
+1. If you've set your own accent colour, remove it so the theme's red shows:
+
+   ```sh
+   kwriteconfig6 --file kdeglobals --group General --key AccentColor --delete
+   ```
+
+2. Turn on dark or light:
+
+   ```sh
+   plasma-apply-colorscheme BepisDark
+   plasma-apply-colorscheme BepisLight
+   ```
 
 ## Colours
 
