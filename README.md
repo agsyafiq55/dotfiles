@@ -12,7 +12,7 @@ The colours are paper grey or black with one red accent. Green and yellow are fo
 
 ## Set up
 
-On macOS, Debian or Ubuntu, run:
+On Debian or Ubuntu, install git first with `sudo apt install git`. Then on macOS, Debian or Ubuntu, run:
 
 ```sh
 git clone https://github.com/agsyafiq55/dotfiles.git ~/Projects/dotfiles
@@ -23,7 +23,9 @@ The script installs kitty, herdr, lazygit and Oh My Zsh if they are missing, lin
 
 It is safe to run again, for example after a failed step or when this repo gets a new file. The settings are links to this folder, so `git pull` updates them, and moving the folder means running the script again.
 
-On other Linux systems, install curl, zsh, kitty and lazygit yourself first. The light and dark colours need kitty 0.38 or newer.
+On other Linux systems, install git, curl, zsh, kitty and lazygit yourself first.
+
+The light and dark colours need kitty 0.38 or newer. Ubuntu 24.04 and Debian 12 have an older kitty and no lazygit package, so the script warns you there and carries on.
 
 Restart kitty. In herdr, press `Ctrl+B`, then `Shift+R` to load the settings. Both have light and dark colours. Kitty follows your desktop, and herdr follows kitty.
 
