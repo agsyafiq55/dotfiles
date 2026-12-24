@@ -134,10 +134,10 @@ The installer adds the colour schemes but doesn't turn them on.
    plasma-apply-colorscheme BepisLight
    ```
 
-3. Set the dark wallpaper, a torii gate drawn in tiny characters:
+3. Set the dark wallpaper, a pagoda under a red moon, drawn in tiny characters:
 
    ```sh
-   plasma-apply-wallpaperimage ~/Projects/dotfiles/kde/wallpapers/torii-dark.png
+   plasma-apply-wallpaperimage ~/Projects/dotfiles/kde/wallpapers/pagoda-dark.png
    ```
 
 ## Colours
