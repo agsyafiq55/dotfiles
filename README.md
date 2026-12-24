@@ -23,7 +23,7 @@ Restart kitty. In herdr, press `Ctrl+B`, then `Shift+R` to load the settings. Bo
 
 ## Sakura tree
 
-Kitty draws `kitty/sakura.png` in the bottom left corner of every window, behind the text. In herdr it sits at the bottom of the sidebar. The picture is a still frame of the text tree on my website. To remove it, delete the `window_logo` lines from `kitty/kitty.conf`.
+Kitty draws `kitty/sakura.png` in the bottom left corner of every window, behind the text. In herdr it sits at the bottom of the sidebar. The picture is a simpler, still version of the text tree on my website. To remove it, delete the `window_logo` lines from `kitty/kitty.conf`.
 
 ## Herdr shortcuts I added
 
