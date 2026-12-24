@@ -60,7 +60,6 @@ tab_bar_right = [
 tab_bar_right_separator = " · "
 
 [ui.sidebar.agents]
-row_gap = 1
 rows = [
   ["state_icon", { token = "workspace", bold = true }, "state_text"],
   ["terminal_title_stripped"],
@@ -88,11 +87,3 @@ command = "exec \"${SHELL:-sh}\""
 description = "open a scratch terminal"
 width = "70%"
 height = "60%"
-
-[[keys.command]]
-key = "prefix+alt+s"
-type = "popup"
-command = "~/.config/herdr/sakura.sh"
-description = "show the sakura tree"
-width = 50
-height = 20

@@ -15,11 +15,15 @@ Clone the repo into `~/Projects/dotfiles`. Back up your own kitty and herdr file
 
 ```sh
 mkdir -p ~/.config/kitty ~/.config/herdr
-ln -sf ~/Projects/dotfiles/kitty/*.conf ~/.config/kitty/
-ln -sf ~/Projects/dotfiles/herdr/* ~/.config/herdr/
+ln -sf ~/Projects/dotfiles/kitty/* ~/.config/kitty/
+ln -sf ~/Projects/dotfiles/herdr/config.toml ~/.config/herdr/
 ```
 
 Restart kitty. In herdr, press `Ctrl+B`, then `Shift+R` to load the settings. Both have light and dark colours. Kitty follows your desktop, and herdr follows kitty.
+
+## Sakura tree
+
+Kitty draws `kitty/sakura.png` in the bottom left corner of every window, behind the text. In herdr it sits at the bottom of the sidebar. To remove it, delete the `window_logo` lines from `kitty/kitty.conf`.
 
 ## Herdr shortcuts I added
 
@@ -27,5 +31,4 @@ Press `Ctrl+B` first, then:
 
 - `Alt+G` opens lazygit in a pop-up. You need lazygit installed.
 - `Alt+T` opens a spare terminal in a pop-up. Type `exit` to close it.
-- `Alt+S` shows a sakura tree. Press any key to close it.
 - `Alt+1` to `Alt+9` jumps to that agent in the sidebar.
