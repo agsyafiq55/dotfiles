@@ -12,16 +12,18 @@ The colours are paper grey or black with one red accent. Green and yellow are fo
 
 ## Set up
 
-Clone the repo into `~/Projects/dotfiles`. Install Oh My Zsh first. Back up your own kitty and herdr files, because these commands replace files that have the same name.
+On macOS, Debian or Ubuntu, run:
 
 ```sh
-mkdir -p ~/.config/kitty ~/.config/herdr
-ln -sf ~/Projects/dotfiles/kitty/* ~/.config/kitty/
-ln -sf ~/Projects/dotfiles/herdr/config.toml ~/.config/herdr/
-ln -sf ~/Projects/dotfiles/zsh/bepis.zsh-theme ~/.oh-my-zsh/custom/themes/
+git clone https://github.com/agsyafiq55/dotfiles.git ~/Projects/dotfiles
+~/Projects/dotfiles/install.sh
 ```
 
-In `~/.zshrc`, set `ZSH_THEME="bepis"`.
+The script installs kitty, herdr, lazygit and Oh My Zsh if they are missing, links the settings into place and sets the `bepis` theme in `~/.zshrc`. On macOS it also installs Homebrew if needed. Files it would replace are renamed to end in `.backup-` and the date.
+
+It is safe to run again, for example after a failed step or when this repo gets a new file. The settings are links to this folder, so `git pull` updates them, and moving the folder means running the script again.
+
+On other Linux systems, install curl, zsh, kitty and lazygit yourself first. The light and dark colours need kitty 0.38 or newer.
 
 Restart kitty. In herdr, press `Ctrl+B`, then `Shift+R` to load the settings. Both have light and dark colours. Kitty follows your desktop, and herdr follows kitty.
 
