@@ -9,11 +9,11 @@ shown = {}
 
 
 def time_of_day(hour):
-    if 6 <= hour < 10:
+    if 6 <= hour < 12:
         return "morning"
-    if 10 <= hour < 17:
+    if 12 <= hour < 16:
         return "day"
-    if 17 <= hour < 20:
+    if 16 <= hour < 18:
         return "evening"
     return "night"
 

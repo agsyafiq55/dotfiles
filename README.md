@@ -102,7 +102,7 @@ The tree appears in the corner while herdr is running, and changes colour throug
 
 | Morning | Day | Evening | Night |
 | --- | --- | --- | --- |
-| 6:00 to 10:00 | 10:00 to 17:00 | 17:00 to 20:00 | 20:00 to 6:00 |
+| 6:00 to 12:00 | 12:00 to 16:00 | 16:00 to 18:00 | 18:00 to 6:00 |
 
 To remove it, delete the `watcher` and `window_logo` lines from `kitty/kitty.conf`.
 
